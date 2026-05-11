@@ -27,7 +27,7 @@ Le fichier [001.init.sql](https://github.com/AntoineLaLune/Projet-Ticketing/blob
 
 ### API
 
-L'API suis architecture REST, vous pouvez retrouver un swagger dédié à [cette adresse](http://31.35.40.141:3333/api-docs/).  
+L'API suis architecture REST, vous pouvez retrouver un swagger dédié à ~~cette adresse~~ (Draft).  
 
 ### Serveur
 
